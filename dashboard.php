@@ -118,6 +118,24 @@ if (isset($_SESSION['role'])) {
             transform: translateY(-2px);
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
+        .btn-primary {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .btn-primary:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
         .button-container {
             text-align: center;
             margin-top: 30px;
@@ -173,6 +191,9 @@ if (isset($_SESSION['role'])) {
                 </div>
             </div>
             
+            <div class="button-container">
+                <a href="admin.php" class="btn-primary">ຈັດການບັນຊີຜູ້ໃຊ້</a>
+            </div>
             <div class="button-container">
                 <a href="logout.php" class="btn-logout">🚪 Logout</a>
             </div>
